@@ -21,7 +21,10 @@ fi
 for f in "$SRC"/*.assets "$SRC"/level0 "$SRC"/level1; do
   [[ -f "$f" ]] && cp "$f" "$DATA/" && echo "-> ${f:t}"
 done
-for f in "$SRC"/aa/*.bundle; do
-  [[ -f "$f" ]] && cp "$f" "$AA/" && echo "-> aa/${f:t}"
+for f in "$SRC"/aa/*.bundle(N); do
+  cp "$f" "$AA/" && echo "-> aa/${f:t}"
+done
+for f in "$SRC"/Managed/*.dll(N); do
+  cp "$f" "$DATA/Managed/" && echo "-> Managed/${f:t}"
 done
 echo "done (${1:-install})"

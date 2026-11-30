@@ -1,0 +1,607 @@
+[
+ {
+  "method": "CoffeeBox.Crew.CrewManifestFrontEndManager::DEBUG_HIDDEN",
+  "text": " has left the expedition",
+  "ru": " покидает экспедицию"
+ },
+ {
+  "method": "CoffeeBox.Crew.CrewManifestFrontEndManager::DEBUG_MISSING",
+  "text": " is missing!",
+  "ru": " пропадает без вести!"
+ },
+ {
+  "method": "CoffeeBox.Crew.CrewManifestFrontEndManager::DEBUG_UnlockInManifest",
+  "text": " added to Manifest!",
+  "ru": " теперь в списке экипажа!"
+ },
+ {
+  "method": "CoffeeBox.Crew.CrewManifestFrontEndManager::DistributeFactRemoval",
+  "text": "has been cured of their <resource_frost> Freezing!",
+  "ru": "больше не страдает от <resource_frost> переохлаждения!"
+ },
+ {
+  "method": "CoffeeBox.Crew.CrewManifestFrontEndManager::DistributeFactRemoval",
+  "text": "is no longer <resource_disease> Malnourished!",
+  "ru": "больше не страдает от <resource_disease> истощения!"
+ },
+ {
+  "method": "CoffeeBox.Crew.CrewManifestFrontEndManager::EndOfWeekResolveAfflictions",
+  "text": " has succumbed to their <resource_frost> Frostbite!#KILL_",
+  "ru": " умирает от <resource_frost> обморожения!#KILL_"
+ },
+ {
+  "method": "CoffeeBox.Crew.CrewManifestFrontEndManager::EndOfWeekResolveAfflictions",
+  "text": " has succumbed to their <resource_disease> Scurvy!#KILL_",
+  "ru": " умирает от <resource_disease> цинги!#KILL_"
+ },
+ {
+  "method": "CoffeeBox.Crew.CrewManifestFrontEndManager::EndOfWeekResolveAfflictions",
+  "text": "'s <resource_frost> Freezing has progressed into <resource_frost> Frostbite!#AddFactToCharacter_",
+  "ru": " — <resource_frost> переохлаждение переходит в <resource_frost> обморожение!#AddFactToCharacter_"
+ },
+ {
+  "method": "CoffeeBox.Crew.CrewManifestFrontEndManager::EndOfWeekResolveAfflictions",
+  "text": "'s <resource_disease> Malnourishment has progressed into <resource_disease> Scurvy!#AddFactToCharacter_",
+  "ru": " — <resource_disease> истощение переходит в <resource_disease> цингу!#AddFactToCharacter_"
+ },
+ {
+  "method": "CoffeeBox.Crew.CrewManifestFrontEndManager::EndOfWeekResolveAfflictions",
+  "text": " is no longer <resource_trauma> Demoralised. <resource_decorum> -5 Decorum!#AlterDecorum_-5#SpawnAfflictionEmote_",
+  "ru": " больше не в <resource_trauma> упадке духа. <resource_decorum> -5 к дисциплине!#AlterDecorum_-5#SpawnAfflictionEmote_"
+ },
+ {
+  "method": "CoffeeBox.Crew.CrewManifestFrontEndManager::EndOfWeekResolveAfflictions",
+  "text": " is <resource_trauma> Demoralised. <resource_decorum> -5 Decorum!#AlterDecorum_-5#AddFactToCharacter_",
+  "ru": " в <resource_trauma> упадке духа. <resource_decorum> -5 к дисциплине!#AlterDecorum_-5#AddFactToCharacter_"
+ },
+ {
+  "method": "CoffeeBox.Crew.CrewManifestFrontEndManager::GetCrewMemberStateString",
+  "text": "<resource_missing> Missing",
+  "ru": "<resource_missing> Судьба неизвестна"
+ },
+ {
+  "method": "CoffeeBox.Crew.CrewManifestFrontEndManager::GetCrewMemberStateString",
+  "text": "<resource_locked> Invalid",
+  "ru": "<resource_locked> Не может работать"
+ },
+ {
+  "method": "CoffeeBox.Crew.CrewManifestFrontEndManager::GetCrewMemberStateString",
+  "text": "<resource_locked> Deployed",
+  "ru": "<resource_locked> На задании"
+ },
+ {
+  "method": "CoffeeBox.Crew.CrewManifestFrontEndManager::InspectCrewMemberInManifest",
+  "text": "<resource_missing> Undiscovered",
+  "ru": "<resource_missing> Ещё не знакомы"
+ },
+ {
+  "method": "CoffeeBox.Ink.InkMaster::HandleSaving",
+  "text": "Saved!",
+  "ru": "Сохранено!"
+ },
+ {
+  "method": "CoffeeBox.Ink.InkMaster::HandleSaving",
+  "text": "Saved Game to Tree!",
+  "ru": "Игра сохранена!"
+ },
+ {
+  "method": "CoffeeBox.Ink.InkMaster::LockRewindINK",
+  "text": "Time Scrubbing Locked!",
+  "ru": "Перемотка времени недоступна!"
+ },
+ {
+  "method": "CoffeeBox.Ink.InkMaster::UnlockRewindINK",
+  "text": "Stained with Awareness!",
+  "ru": "Печать прозрения!"
+ },
+ {
+  "method": "CoffeeBox.Settings.SettingsManager/<>c::<InitVideoUIElements>b__45_4",
+  "text": "Hz",
+  "ru": "Гц"
+ },
+ {
+  "method": "CoffeeBox.Settings.SettingsManager::InitAccessibilityUIElements",
+  "text": "Text Size",
+  "ru": "Размер текста"
+ },
+ {
+  "method": "CoffeeBox.Settings.SettingsManager::InitAccessibilityUIElements",
+  "text": "Disable Decorum Game Overs",
+  "ru": "Без поражения из-за дисциплины"
+ },
+ {
+  "method": "CoffeeBox.Settings.SettingsManager::InitGameplayUIElements",
+  "text": "Zooming Speed",
+  "ru": "Скорость приближения"
+ },
+ {
+  "method": "CoffeeBox.Settings.SettingsManager::InitGameplayUIElements",
+  "text": "Panning Speed",
+  "ru": "Скорость прокрутки"
+ },
+ {
+  "method": "CoffeeBox.Settings.SettingsManager::InitSoundUIElements",
+  "text": "Master Volume",
+  "ru": "Общая громкость"
+ },
+ {
+  "method": "CoffeeBox.Settings.SettingsManager::InitSoundUIElements",
+  "text": "Music Volume",
+  "ru": "Громкость музыки"
+ },
+ {
+  "method": "CoffeeBox.Settings.SettingsManager::InitSoundUIElements",
+  "text": "Sound Effects Volume",
+  "ru": "Громкость эффектов"
+ },
+ {
+  "method": "CoffeeBox.Settings.SettingsManager::InitVideoUIElements",
+  "text": "Window Mode",
+  "ru": "Режим окна"
+ },
+ {
+  "method": "CoffeeBox.Settings.SettingsManager::InitVideoUIElements",
+  "text": "Resolution",
+  "ru": "Разрешение"
+ },
+ {
+  "method": "CoffeeBox.Settings.SettingsManager::InitVideoUIElements",
+  "text": "Graphics Quality",
+  "ru": "Качество графики"
+ },
+ {
+  "method": "CoffeeBox.Settings.SettingsManager::InitVideoUIElements",
+  "text": "Texture Quality",
+  "ru": "Качество текстур"
+ },
+ {
+  "method": "CoffeeBox.Settings.SettingsManager::ResetSettings",
+  "text": "Settings Reset!",
+  "ru": "Настройки сброшены!"
+ },
+ {
+  "method": "CoffeeBox.Settings.SettingsManager::UpdateVSyncOptions",
+  "text": "Uncapped Framerate",
+  "ru": "Без ограничения"
+ },
+ {
+  "method": "CoffeeBox.UI.UISaveSlot::Load",
+  "text": "Loaded!",
+  "ru": "Загружено!"
+ },
+ {
+  "method": "CoffeeBox.UI.UISaveSlot::PreLoad",
+  "text": "Save Slot ",
+  "ru": "Ячейка "
+ },
+ {
+  "method": "CoffeeBox.UI.UISaveSlot::PreLoad",
+  "text": "\nEMPTY",
+  "ru": "\nПУСТО"
+ },
+ {
+  "method": "CoffeeBox.Utilities.AssetLoader/<LoadRoutine>d__33::MoveNext",
+  "text": "Loading",
+  "ru": "Загрузка"
+ },
+ {
+  "method": "CoffeeBox.Utilities.AssetLoader/<LoadRoutine>d__33::MoveNext",
+  "text": "Loaded!",
+  "ru": "Загружено!"
+ },
+ {
+  "method": "CoffeeBox.VotingTopic::SetTopicName",
+  "text": "Abstain",
+  "ru": "Воздержаться"
+ },
+ {
+  "method": "CoffeeBox.WeeksLabel::GetValuesFromInkle",
+  "text": "Week ",
+  "ru": "Неделя "
+ },
+ {
+  "method": "LoadSaveTree::RefreshColumnWeekLabels",
+  "text": "Week ",
+  "ru": "Неделя "
+ },
+ {
+  "method": "TimeOfDayManager::UpdateTimeOfDayTextLabel",
+  "text": "Week ",
+  "ru": "Неделя "
+ },
+ {
+  "method": "CrewMeepleManager::AddToLifeboatINK",
+  "text": " added to Lifeboat ",
+  "ru": " садится в шлюпку № "
+ },
+ {
+  "method": "CrewMeepleManager::ClearLifeboatINK",
+  "text": "Crew removed from Lifeboat ",
+  "ru": "Экипаж высажен из шлюпки № "
+ },
+ {
+  "method": "LoadSaveTree/<>c__DisplayClass143_0::<ShowStainedSaveFilesWarning>b__0",
+  "text": "Branched out from Week ",
+  "ru": "Новая ветвь от недели "
+ },
+ {
+  "method": "LoadSaveTree/<>c__DisplayClass145_0::<ShowOverwrittingUnstainedSaveFilesWarning>b__0",
+  "text": "Rewound to Week ",
+  "ru": "Возврат к неделе "
+ },
+ {
+  "method": "LoadSaveTree/<>c__DisplayClass147_0::<ShowPruneDeletionWarning>b__0",
+  "text": "Week ",
+  "ru": "Сохранение недели "
+ },
+ {
+  "method": "LoadSaveTree/<>c__DisplayClass147_0::<ShowPruneDeletionWarning>b__0",
+  "text": " Save Deleted!",
+  "ru": " удалено!"
+ },
+ {
+  "method": "LoadSaveTree::LoadInspectionData",
+  "text": " - <size=24>Manual Save",
+  "ru": " — <size=24>Ручное сохранение"
+ },
+ {
+  "method": "LoadSaveTree::LoadInspectionData",
+  "text": "<resource_TimeFruit> Stained by Awareness...",
+  "ru": "<resource_TimeFruit> Отмечено печатью прозрения..."
+ },
+ {
+  "method": "LoadSaveTree::LoadInspectionData",
+  "text": "<resource_locked> Locked in the past...",
+  "ru": "<resource_locked> Заперто в прошлом..."
+ },
+ {
+  "method": "LoadSaveTree::LoadInspectionData",
+  "text": "Difficulty:\t<b>",
+  "ru": "Сложность:\t<b>"
+ },
+ {
+  "method": "LoadSaveTree::PruneModeOFF",
+  "text": "Select a week to continue from...",
+  "ru": "Выберите неделю, с которой продолжить..."
+ },
+ {
+  "method": "LoadSaveTree::PruneModeON",
+  "text": "Select a week to prune and delete...",
+  "ru": "Выберите неделю, чтобы срезать и удалить..."
+ },
+ {
+  "method": "LoadSaveTree::ReorganiseTree",
+  "text": "Branches: ",
+  "ru": "Ветви: "
+ },
+ {
+  "method": "LoadSaveTree::Update",
+  "text": "Start a new expedition...",
+  "ru": "Начать новую экспедицию..."
+ },
+ {
+  "method": "LoadSaveTree::Update",
+  "text": "Select a week to continue from...",
+  "ru": "Выберите неделю, с которой продолжить..."
+ },
+ {
+  "method": "ResourceSlider::UpdateDangerValues",
+  "text": "Starvation",
+  "ru": "Голод"
+ },
+ {
+  "method": "ResourceSliderController::UpdateFoodRationsExplainerText",
+  "text": " <resource_food> per <resource_crew>",
+  "ru": " <resource_food> на <resource_crew>"
+ },
+ {
+  "method": "ResourceSliderController::UpdateFuelRationsExplainerText",
+  "text": " <resource_fuel> per <resource_crew>",
+  "ru": " <resource_fuel> на <resource_crew>"
+ },
+ {
+  "method": "TimeOfDayManager::SetGlobalWeeksPassedINK",
+  "text": "Global Week set to: ",
+  "ru": "Счётчик недель: "
+ },
+ {
+  "method": "CoffeeBox.CalendarWeek::PopulateValuesFromINK",
+  "text": "WEEK ",
+  "ru": "НЕДЕЛЯ "
+ },
+ {
+  "method": "CoffeeBox.CalendarWeek::SetWeek",
+  "text": "WEEK ",
+  "ru": "НЕДЕЛЯ "
+ },
+ {
+  "method": "CoffeeBox.Crew.CrewMember::AlterLoyalty",
+  "text": "</color> Loyalty!",
+  "ru": "</color> к верности!"
+ },
+ {
+  "method": "CoffeeBox.Crew.CrewMember::AlterLoyalty",
+  "text": "</color> Loyalty! ",
+  "ru": "</color> к верности! "
+ },
+ {
+  "method": "CoffeeBox.Crew.CrewMember::AlterLoyalty",
+  "text": "Gained ",
+  "ru": "Верность завоёвана — "
+ },
+ {
+  "method": "CoffeeBox.Crew.CrewMember::AlterLoyalty",
+  "text": "'s Loyalty!",
+  "ru": "!"
+ },
+ {
+  "method": "CoffeeBox.Crew.CrewMember::AlterLoyalty",
+  "text": "Lost ",
+  "ru": "Верность утрачена — "
+ },
+ {
+  "method": "EndOfWeekScoreCardManager::RefreshSliderWarningsAndNotifications",
+  "text": "</color> Loyalty! ",
+  "ru": "</color> к верности! "
+ },
+ {
+  "method": "CoffeeBox.DialogueChoiceUX::HideIceSlots",
+  "text": "CONFIRM YOUR ORDERS",
+  "ru": "ПОДТВЕРДИТЬ ПРИКАЗЫ"
+ },
+ {
+  "method": "EndOfWeekScoreCardManager::OnStartNextWeekComplete",
+  "text": "CONFIRM YOUR ORDERS",
+  "ru": "ПОДТВЕРДИТЬ ПРИКАЗЫ"
+ },
+ {
+  "method": "EndOfWeekScoreCardManager/<ScoreCardWeeklyEventsRoutine>d__40::MoveNext",
+  "text": "CONFIRM RATIONS",
+  "ru": "ПОДТВЕРДИТЬ ПАЙКИ"
+ },
+ {
+  "method": "EndOfWeekScoreCardManager/<TimeLapseRoutine>d__42::MoveNext",
+  "text": "REVEAL YOUR FATE",
+  "ru": "УЗНАТЬ СВОЮ СУДЬБУ"
+ },
+ {
+  "method": "EndOfWeekScoreCardManager/<TimeLapseRoutine>d__42::MoveNext",
+  "text": "START NEXT WEEK",
+  "ru": "НАЧАТЬ НОВУЮ НЕДЕЛЮ"
+ },
+ {
+  "method": "ZoomedObjectPaintingManager/<OnHideObjectPaintingsComplete>d__12::MoveNext",
+  "text": "CONFIRM YOUR ORDERS!",
+  "ru": "ПОДТВЕРДИТЬ ПРИКАЗЫ!"
+ },
+ {
+  "method": "ZoomedObjectPaintingManager::HideAllObjectPaintings",
+  "text": "CONFIRM YOUR ORDERS!",
+  "ru": "ПОДТВЕРДИТЬ ПРИКАЗЫ!"
+ },
+ {
+  "method": "ZoomedObjectPaintingManager::SetConfirmButtonText",
+  "text": "CONFIRM YOUR ORDERS!",
+  "ru": "ПОДТВЕРДИТЬ ПРИКАЗЫ!"
+ },
+ {
+  "method": "ZoomedObjectPaintingManager::SetConfirmButtonText",
+  "text": "FEED THE HOOSH!",
+  "ru": "НАПОЛНИТЬ КОТЁЛ!"
+ },
+ {
+  "method": "ZoomedObjectPaintingManager::SetConfirmButtonText",
+  "text": "FEED THE FURNACE!",
+  "ru": "ПОДБРОСИТЬ В ТОПКУ!"
+ },
+ {
+  "method": "ZoomedObjectPaintingManager::SetConfirmButtonText",
+  "text": "COMMAND TO REST!",
+  "ru": "ПРИКАЗАТЬ ОТДЫХАТЬ!"
+ },
+ {
+  "method": "ZoomedObjectPaintingManager::SetConfirmButtonText",
+  "text": "INTERVIEW!",
+  "ru": "ВЗЯТЬ ИНТЕРВЬЮ!"
+ },
+ {
+  "method": "ZoomedObjectPaintingManager::SetConfirmButtonText",
+  "text": "SEND BEYOND",
+  "ru": "ОТПРАВИТЬ ЗА ГРАНЬ"
+ },
+ {
+  "method": "CoffeeBox.FactBadge::SetDiscovered",
+  "text": "Freezing",
+  "ru": "Переохлаждение"
+ },
+ {
+  "method": "CoffeeBox.FactBadge::SetDiscovered",
+  "text": "Frostbite",
+  "ru": "Обморожение"
+ },
+ {
+  "method": "CoffeeBox.FactBadge::SetDiscovered",
+  "text": "Healed Freezing",
+  "ru": "Переохлаждение вылечено"
+ },
+ {
+  "method": "CoffeeBox.FactBadge::SetDiscovered",
+  "text": "Healed Frostbite",
+  "ru": "Обморожение вылечено"
+ },
+ {
+  "method": "CoffeeBox.MasterUIManager::PhotoModeOFF",
+  "text": "Photo Mode OFF",
+  "ru": "Фоторежим выключен"
+ },
+ {
+  "method": "CoffeeBox.MasterUIManager::PhotoModeON",
+  "text": "Photo Mode ON",
+  "ru": "Фоторежим включён"
+ },
+ {
+  "method": "CoffeeBox.MasterUIManager::TutorialMessageAdvanceTimeOfDay",
+  "text": "Hold <button_advancetimeofday> to advance to the next week.",
+  "ru": "Удерживайте <button_advancetimeofday>, чтобы перейти к следующей неделе."
+ },
+ {
+  "method": "CoffeeBox.MasterUIManager::TutorialMessagePanning",
+  "text": "Use <button_dragCamera> to pan around",
+  "ru": "Используйте <button_dragCamera>, чтобы перемещать камеру"
+ },
+ {
+  "method": "CoffeeBox.MasterUIManager::TutorialMessagePanning",
+  "text": "Use <axis_dragDelta> + <button_dragCamera> to pan around.",
+  "ru": "Используйте <axis_dragDelta> + <button_dragCamera>, чтобы перемещать камеру."
+ },
+ {
+  "method": "CoffeeBox.MasterUIManager::TutorialMessagePanning",
+  "text": "Use <axis_dragDelta> + <axis_playerMovement> to pan around",
+  "ru": "Используйте <axis_dragDelta> + <axis_playerMovement>, чтобы перемещать камеру"
+ },
+ {
+  "method": "CoffeeBox.MasterUIManager::TutorialMessageZooming",
+  "text": "Use <axis_zoom> to zoom.",
+  "ru": "Используйте <axis_zoom>, чтобы изменить масштаб."
+ },
+ {
+  "method": "CoffeeBox.Resource::ShowToolTip",
+  "text": " Deployable Crew Members",
+  "ru": " Свободные члены экипажа"
+ },
+ {
+  "method": "CoffeeBox.UI.LoadSaveMenu::Open",
+  "text": "Load",
+  "ru": "Загрузка"
+ },
+ {
+  "method": "CoffeeBox.UI.LoadSaveMenu::Open",
+  "text": "Save",
+  "ru": "Сохранение"
+ },
+ {
+  "method": "CoffeeBox.UI.MainMenu/<ImportSavesRoutine>d__36::MoveNext",
+  "text": "No demo files found to import!",
+  "ru": "Сохранений демоверсии для импорта не найдено!"
+ },
+ {
+  "method": "CoffeeBox.UI.MainMenu/<ImportSavesRoutine>d__36::MoveNext",
+  "text": "Demo files found and imported!",
+  "ru": "Сохранения демоверсии найдены и импортированы!"
+ },
+ {
+  "method": "CoffeeBox.UI.MainMenu::Update",
+  "text": "New Game",
+  "ru": "Новая игра"
+ },
+ {
+  "method": "CoffeeBox.UI.MainMenu::Update",
+  "text": "Continue",
+  "ru": "Продолжить"
+ },
+ {
+  "method": "CoffeeBox.VotingManager/<Territory_1_CaptainsVoteRoutine>d__40::MoveNext",
+  "text": "Vote for the Next Captain!",
+  "ru": "Проголосуйте за нового капитана!"
+ },
+ {
+  "method": "CoffeeBox.VotingManager/<Territory_5_CaptainsVoteRoutine>d__42::MoveNext",
+  "text": "Vote for the Next Captain!",
+  "ru": "Проголосуйте за нового капитана!"
+ },
+ {
+  "method": "CoffeeBox.VotingManager/<Territory_5_RescueVoteRoutine>d__44::MoveNext",
+  "text": "Who will Stand Up for Captain Shaw?",
+  "ru": "Кто вступится за капитана Шоу?"
+ },
+ {
+  "method": "EndOfWeekScoreCardManager/<TimeLapseRoutine>d__42::MoveNext",
+  "text": "END OF WEEK ",
+  "ru": "КОНЕЦ НЕДЕЛИ "
+ },
+ {
+  "method": "EndOfWeekScoreCardManager::ClearAllMidWeekLogLines",
+  "text": "Week ",
+  "ru": "Неделя "
+ },
+ {
+  "method": "EndOfWeekScoreCardManager::AssignKashaConsequences",
+  "text": " raised their spirits speaking to <resource_camera> Kasha. No longer <resource_trauma> Demoralised.#RemoveFactFromCharacter_",
+  "ru": " приободряется после беседы с <resource_camera> Кэшей. <resource_trauma> Упадок духа позади.#RemoveFactFromCharacter_"
+ },
+ {
+  "method": "EndOfWeekScoreCardManager::AssignKashaConsequences",
+  "text": " raised their spirits speaking to <resource_camera> Kasha. No longer <resource_trauma> Grief-Stricken.#RemoveFactFromCharacter_",
+  "ru": " приободряется после беседы с <resource_camera> Кэшей. <resource_trauma> Горе отступило.#RemoveFactFromCharacter_"
+ },
+ {
+  "method": "EndOfWeekScoreCardManager::AssignMedBayConsequences",
+  "text": " was <resource_doctor> cured of their <resource_wound> Steam Burn.#RemoveFactFromCharacterInstant_",
+  "ru": " <resource_doctor> излечивается от <resource_wound> ожога паром.#RemoveFactFromCharacterInstant_"
+ },
+ {
+  "method": "EndOfWeekScoreCardManager::AssignMedBayConsequences",
+  "text": " was <resource_doctor> cured of their <resource_wound> Wounds.#RemoveFactFromCharacterInstant_",
+  "ru": " <resource_doctor> излечивается от <resource_wound> ран.#RemoveFactFromCharacterInstant_"
+ },
+ {
+  "method": "EndOfWeekScoreCardManager::AssignMedBayConsequences",
+  "text": " was <resource_doctor> cured of their <resource_disease> Food Poisoning.",
+  "ru": " <resource_doctor> излечивается от <resource_disease> пищевого отравления."
+ },
+ {
+  "method": "EndOfWeekScoreCardManager::AssignMedBayConsequences",
+  "text": " was <resource_doctor> cured of their <resource_disease> Malnourishment.#RemoveFactFromCharacterInstant_",
+  "ru": " <resource_doctor> излечивается от <resource_disease> истощения.#RemoveFactFromCharacterInstant_"
+ },
+ {
+  "method": "EndOfWeekScoreCardManager::AssignMedBayConsequences",
+  "text": " was <resource_doctor> cured of their <resource_disease> Scurvy.#RemoveFactFromCharacterInstant_",
+  "ru": " <resource_doctor> излечивается от <resource_disease> цинги.#RemoveFactFromCharacterInstant_"
+ },
+ {
+  "method": "EndOfWeekScoreCardManager::AssignMedBayConsequences",
+  "text": " was <resource_doctor> cured of their <resource_frost> Freezing.#RemoveFactFromCharacterInstant_",
+  "ru": " <resource_doctor> излечивается от <resource_frost> переохлаждения.#RemoveFactFromCharacterInstant_"
+ },
+ {
+  "method": "EndOfWeekScoreCardManager::AssignMedBayConsequences",
+  "text": " was <resource_doctor> cured of their <resource_frost> Frostbite.#RemoveFactFromCharacterInstant_",
+  "ru": " <resource_doctor> излечивается от <resource_frost> обморожения.#RemoveFactFromCharacterInstant_"
+ },
+ {
+  "method": "PartyBadgeManager::RefreshBages",
+  "text": " has left your party!",
+  "ru": " покидает ваш отряд!"
+ },
+ {
+  "method": "PartyBadgeManager::RefreshBages",
+  "text": " has joined your party!",
+  "ru": " присоединяется к вашему отряду!"
+ },
+ {
+  "method": "SaveTreeSlot::LoadThisSave",
+  "text": "You can't branch out any further, delete some branches!",
+  "ru": "Больше ветвиться нельзя — удалите часть веток!"
+ },
+ {
+  "method": "SaveTreeSlot::OnSelect",
+  "text": "WEEK ",
+  "ru": "НЕДЕЛЯ "
+ },
+ {
+  "method": "WeeklyTitleCardText::GameOver",
+  "text": "GAME OVER",
+  "ru": "ИГРА ОКОНЧЕНА"
+ },
+ {
+  "method": "WeeklyTitleCardText::GameOver",
+  "text": "You survived ",
+  "ru": "Вы продержались "
+ },
+ {
+  "method": "WeeklyTitleCardText::GameOver",
+  "text": " Weeks.",
+  "ru": " нед."
+ }
+]

@@ -26,3 +26,7 @@ __pycache__/
 *.pyc
 .DS_Store
 .venv/
+
+# сборка утилиты для строк DLL
+work/csstrings-bin/
+work/ui/

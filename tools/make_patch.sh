@@ -18,7 +18,8 @@ if [[ ! -f "$BK/SHA256SUMS" ]]; then
   echo "== backing up original game files"
   mkdir -p "$BK/aa"
   while read -r sum name; do
-    if [[ $name == aa/* ]]; then cp "$AA/${name#aa/}" "$BK/aa/"; else cp "$DATA/$name" "$BK/"; fi
+    mkdir -p "$BK/${name:h}"
+    if [[ $name == aa/* ]]; then cp "$AA/${name#aa/}" "$BK/$name"; else cp "$DATA/$name" "$BK/$name"; fi
   done < tools/original.sha256
   cp tools/original.sha256 "$BK/SHA256SUMS"
 fi
@@ -42,8 +43,9 @@ EOF
 echo "== building the Russian story"
 "$PY" -I tools/tl_build.py work/ink/original.json work/tl work/tl/ru_build.json
 
-# 4. fonts with Cyrillic, then the story into sharedassets0.assets
+# 4. fonts with Cyrillic, then the story into sharedassets0.assets (always from pristine originals)
 echo "== patching fonts"
+rm -rf work/patched
 mkdir -p work/patched
 "$PY" -I tools/patch_fonts.py "$DATA" "$BK" work/patched \
   fonts/EBGaramond-Medium.ttf fonts/Kurale-Regular.ttf 1.0 0.9
@@ -51,6 +53,16 @@ echo "== patching the story"
 "$PY" -I tools/patch_ink_asset.py work/patched/sharedassets0.assets work/tl/ru_build.json work/patched/sharedassets0.assets.new
 mv work/patched/sharedassets0.assets.new work/patched/sharedassets0.assets
 
-# 5. install
+# 5. interface outside the story: TextMeshPro texts and achievements, then strings in the game code
+echo "== patching interface texts"
+"$PY" -I tools/patch_ui.py apply "$DATA" "$BK" work/patched translation/ui.json
+echo "== patching strings in Assembly-CSharp.dll"
+command -v dotnet >/dev/null || { echo "dotnet SDK not found (needed for tools/csstrings)" >&2; exit 1; }
+[[ -f work/csstrings-bin/csstrings.dll ]] || dotnet build tools/csstrings -c Release -o work/csstrings-bin >/dev/null
+mkdir -p work/patched/Managed
+dotnet work/csstrings-bin/csstrings.dll patch "$BK/Managed/Assembly-CSharp.dll" translation/ui_code.json \
+  work/patched/Managed/Assembly-CSharp.dll "$DATA/Managed"
+
+# 6. install
 [[ "${1:-}" == "--no-install" ]] && { echo "built into work/patched (not installed)"; exit 0; }
 zsh tools/install.sh
