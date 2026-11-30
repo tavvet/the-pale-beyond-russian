@@ -1,0 +1,28 @@
+# Файлы игры и всё, где лежит её текст, остаются только у вас локально.
+# Английский текст сценария восстанавливается из вашей копии игры (tools/tl_units.py rehydrate).
+backup/
+work/ink/
+work/patched/
+work/patched_test/
+work/screens/
+work/fonts/
+work/ui_fonts.json
+work/inktest-bin/
+work/savetest-bin/
+work/tl/units.json
+work/tl/batches/
+work/tl/prompts/
+work/tl/prompt_*.md
+work/tl/_new/
+work/tl/_pre_choicefix/
+work/tl/ru_build.json
+work/tl/build_report.json
+
+# сборка вспомогательных C#-утилит
+tools/*/obj/
+tools/*/bin/
+
+__pycache__/
+*.pyc
+.DS_Store
+.venv/

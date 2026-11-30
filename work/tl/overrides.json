@@ -1,0 +1,8 @@
+{
+ "_comment": "Пер-прогонные переопределения общих кусков, чей перевод зависит от контекста. Ключ — '#' + id прогона из runs.json.",
+ "#TERRITORY_4_CampInteractions/Week1Evening_CampInteractions_KashaAndCordell_KeptDogs/0/167/b@0": "— это",
+ "#TERRITORY_5_CampInteractions/ViscountEnding_EpilogueConversation_Kasha/0/54/s/8/b@0": "такое",
+ "#TERRITORY_5_CampInteractions/ViscountEnding_EpilogueConversation_Kasha/0/54/s/15/b@0": "было такое",
+ "#TERRITORY_5_HuntReunion/HuntInCaptainsCabin/0/TheCrew/15/c-71/7/c-0/16/g-0/17/b@0": "был",
+ "#TERRITORY_5_FinalVote/0/292/150/85/143/162/95/100/129/284/95/96/74/113/58/129/21/11/s/7/b@0": " мой —"
+}

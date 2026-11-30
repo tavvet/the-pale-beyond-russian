@@ -1,0 +1,227 @@
+{
+  "_comment": "Who speaks: Ink variable or literal label -> character name (EN) and grammatical gender for first-person Russian forms. g: m / f / ? (unsure: avoid gendered forms).",
+  "SURNAME_CAPTAIN": {
+    "name": "Hunt",
+    "g": "m"
+  },
+  "FORENAME_NAVIGATOR": {
+    "name": "Kurt",
+    "g": "m"
+  },
+  "SURNAME_NAVIGATOR": {
+    "name": "Kurt",
+    "g": "m"
+  },
+  "SURNAME_SCIENTIST": {
+    "name": "Templeton",
+    "g": "m"
+  },
+  "FORENAME_PHOTOGRAPHER": {
+    "name": "Kasha",
+    "g": "f"
+  },
+  "SURNAME_ENGINEER": {
+    "name": "Hammond",
+    "g": "m"
+  },
+  "FORENAME_ENGINEER": {
+    "name": "Hammond",
+    "g": "m"
+  },
+  "HammondPseudonym": {
+    "name": "Hammond",
+    "g": "m"
+  },
+  "SURNAME_DOCTOR": {
+    "name": "Nutlee",
+    "g": "m"
+  },
+  "FORENAME_DOCTOR": {
+    "name": "Nutlee",
+    "g": "m"
+  },
+  "NutleePseudonym": {
+    "name": "Nutlee",
+    "g": "m"
+  },
+  "FORENAME_COOK": {
+    "name": "Junior",
+    "g": "m"
+  },
+  "JuniorPseudonym": {
+    "name": "Junior",
+    "g": "m"
+  },
+  "SURNAME_KENNELMASTER": {
+    "name": "Cordell",
+    "g": "f"
+  },
+  "FORENAME_CARPENTER": {
+    "name": "Grimley",
+    "g": "m"
+  },
+  "SURNAME_CARPENTER": {
+    "name": "Grimley",
+    "g": "m"
+  },
+  "GrimleyPseudonym": {
+    "name": "Grimley",
+    "g": "m"
+  },
+  "NAME_LEADDOG": {
+    "name": "Stanberry (lead dog)",
+    "g": "?"
+  },
+  "FC_Sailor_1_Nickname": {
+    "name": "Tashie (Verne Sheridan)",
+    "g": "m"
+  },
+  "FC_Sailor_2_Nickname": {
+    "name": "Two-Jons (Jon Jon)",
+    "g": "m"
+  },
+  "FC_Sailor_2_Surname": {
+    "name": "Two-Jons (Jon Jon)",
+    "g": "m"
+  },
+  "FC_Sailor_3_Nickname": {
+    "name": "Runt (Timmy Ward)",
+    "g": "m"
+  },
+  "FC_Sailor_3_Surname": {
+    "name": "Runt (Timmy Ward)",
+    "g": "m"
+  },
+  "FC_Sailor_4_Nickname": {
+    "name": "Gnomes (Skyler Pleck)",
+    "g": "?"
+  },
+  "FC_Sailor_4_Surname": {
+    "name": "Gnomes (Skyler Pleck)",
+    "g": "?"
+  },
+  "FC_Sailor_5_Nickname": {
+    "name": "Leftie (Harold Turner)",
+    "g": "m"
+  },
+  "FC_Sailor_6_Nickname": {
+    "name": "Tucker (Tolson Higgs)",
+    "g": "m"
+  },
+  "FC_Sailor_7_Nickname": {
+    "name": "Cavity (Raeph Jume)",
+    "g": "m"
+  },
+  "FC_Sailor_8_Nickname": {
+    "name": "Runt's Da' (Doug Ward)",
+    "g": "m"
+  },
+  "FC_Sailor_8_Surname": {
+    "name": "Runt's Da' (Doug Ward)",
+    "g": "m"
+  },
+  "FC_Scout_1_Nickname": {
+    "name": "Quillsey (Haedrian Quill)",
+    "g": "m"
+  },
+  "FC_Scout_2_Nickname": {
+    "name": "Yorrick the Third",
+    "g": "m"
+  },
+  "FC_Scout_2_Surname": {
+    "name": "Yorrick the Third",
+    "g": "m"
+  },
+  "FC_Scout_3_Nickname": {
+    "name": "Flick (Soren Killiper)",
+    "g": "f"
+  },
+  "FC_Engineer_1_Nickname": {
+    "name": "Grips (Gareth Foresetter)",
+    "g": "m"
+  },
+  "FC_Engineer_2_Nickname": {
+    "name": "Dick (Rickie Flogs)",
+    "g": "m"
+  },
+  "FC_Scientist_1_Nickname": {
+    "name": "Mr. Zach (Andrei Isaac)",
+    "g": "m"
+  },
+  "FC_Scientist_2_Nickname": {
+    "name": "Mr. Gloss (Dwight Glossley)",
+    "g": "m"
+  },
+  "FC_Scientist_3_Nickname": {
+    "name": "Mrs. Gloss (Harriet Glossley)",
+    "g": "f"
+  },
+  "FC_Deserter_1_Nickname": {
+    "name": "Smurph (Killian Sanders)",
+    "g": "m"
+  },
+  "FC_Deserter_2_Nickname": {
+    "name": "Corvid (Emilia Sparrow)",
+    "g": "f"
+  },
+  "FC_Deserter_3_Nickname": {
+    "name": "Jo (Josuf Grenn)",
+    "g": "m"
+  },
+  "sealAttackScoutNickname": {
+    "name": "a scout (varies)",
+    "g": "?"
+  },
+  "Minerva": {
+    "name": "Minerva Appertton",
+    "g": "f"
+  },
+  "Hunt": {
+    "name": "Hunt",
+    "g": "m"
+  },
+  "The Captain": {
+    "name": "Hunt",
+    "g": "m"
+  },
+  "Templeton": {
+    "name": "Templeton",
+    "g": "m"
+  },
+  "Kurt": {
+    "name": "Kurt",
+    "g": "m"
+  },
+  "Stanberry": {
+    "name": "Stanberry (lead dog)",
+    "g": "?"
+  },
+  "Nervous Doctor": {
+    "name": "Nervous Doctor",
+    "g": "m"
+  },
+  "Annoyed Scientist": {
+    "name": "Annoyed Scientist",
+    "g": "?"
+  },
+  "Patron": {
+    "name": "Patron",
+    "g": "?"
+  },
+  "Noble": {
+    "name": "Noble",
+    "g": "?"
+  },
+  "Smoking Sailor": {
+    "name": "Smoking Sailor",
+    "g": "m"
+  },
+  "Acrobatic Scout": {
+    "name": "Acrobatic Scout",
+    "g": "?"
+  },
+  "Kennel Owner": {
+    "name": "Kennel Owner",
+    "g": "?"
+  }
+}
