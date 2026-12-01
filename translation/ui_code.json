@@ -603,5 +603,65 @@
   "method": "WeeklyTitleCardText::GameOver",
   "text": " Weeks.",
   "ru": " нед."
+ },
+ {
+  "method": "EndOfWeekScoreCardManager::RefreshSliderWarningsAndNotifications",
+  "text": " crew",
+  "ru": ""
+ },
+ {
+  "method": "EndOfWeekScoreCardManager::RefreshSliderWarningsAndNotifications",
+  "text": "member",
+  "ru": ""
+ },
+ {
+  "method": "EndOfWeekScoreCardManager::RefreshSliderWarningsAndNotifications",
+  "text": "members",
+  "ru": ""
+ },
+ {
+  "method": "EndOfWeekScoreCardManager::RefreshSliderWarningsAndNotifications",
+  "text": " will develop <resource_frost> freezing!",
+  "ru": " — грозит <resource_frost> переохлаждение!"
+ },
+ {
+  "method": "EndOfWeekScoreCardManager::RefreshSliderWarningsAndNotifications",
+  "text": " will be cured of their <resource_frost> freezing!",
+  "ru": " — вылечат от <resource_frost> переохлаждения!"
+ },
+ {
+  "method": "EndOfWeekScoreCardManager::RefreshSliderWarningsAndNotifications",
+  "text": " will become <resource_disease> malnourished!",
+  "ru": " — грозит <resource_disease> истощение!"
+ },
+ {
+  "method": "EndOfWeekScoreCardManager::RefreshSliderWarningsAndNotifications",
+  "text": " will be cured of their <resource_disease> malnourishment!",
+  "ru": " — вылечат от <resource_disease> истощения!"
+ },
+ {
+  "method": "CoffeeBox.Resource::Gain",
+  "text": "</color> available ",
+  "ru": "</color> "
+ },
+ {
+  "method": "CoffeeBox.Resource::Lose",
+  "text": "</color> available ",
+  "ru": "</color> "
+ },
+ {
+  "method": "CoffeeBox.Resource::SetMaxValue",
+  "text": "Max ",
+  "ru": "Максимум "
+ },
+ {
+  "method": "CoffeeBox.Resource::SetMaxValue",
+  "text": " increased to ",
+  "ru": " увеличен до "
+ },
+ {
+  "method": "CoffeeBox.Resource::SetMaxValue",
+  "text": " decreased to ",
+  "ru": " уменьшен до "
  }
 ]

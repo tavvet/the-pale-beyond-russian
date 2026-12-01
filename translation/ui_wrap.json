@@ -4,7 +4,9 @@
   "tools/csstrings wrap вставляет перед выводом вызов функции-словаря: точное совпадение без учёта регистра, затем префикс; иначе текст не меняется.",
   "badges — подписи значков в списке экипажа (CleanFactString + UppercaseFirstLetter; Frostbitten/Gangrene код к этому месту уже заменил строками из ui_code.json).",
   "timeofday — время суток рядом с номером недели (переменная Ink TIME_TIMEOFDAY, которую сценарий сравнивает, поэтому в Ink она английская).",
-  "objectives — названия целей: CleanObjectiveString возвращает для большинства целей их ID (SurviveWinter), код выводит его как есть или с пробелами; переводится результат вызова."
+  "objectives — названия целей: CleanObjectiveString возвращает для большинства целей их ID (SurviveWinter), код выводит его как есть или с пробелами; переводится результат вызова.",
+  "resource_available / resource_genitive — всплывающие уведомления ресурсов (CoffeeBox.Resource.Gain/Lose/SetMaxValue): код подставляет имя из enum ResourceType; переводится только текстовое вхождение, второе (имя иконки) не трогается. «+2 в строю», «+3 еды», «Максимум собак увеличен до 15».",
+  "timeofday также в карточке сохранения (SaveTreeSlot.OnSelect — значение TimeOfDayLabel из файла сейва) и в TimeOfDayManager.UpdateTimeOfDayTextLabel (имя enum TimeOfDay)."
  ],
  "maps": {
   "badges": {
@@ -162,6 +164,21 @@
     "FoodForWinter": "Запасти еды на всю зиму",
     "FindFirearms": "Спасти оружие с «Темперанса»"
    }
+  },
+  "resource_available": {
+   "exact": {
+    "Crew": "в строю",
+    "Dogs": "в строю"
+   }
+  },
+  "resource_genitive": {
+   "exact": {
+    "Crew": "экипажа",
+    "Dogs": "собак",
+    "Fuel": "тепла",
+    "Food": "еды",
+    "Decorum": "дисциплины"
+   }
   }
  },
  "hooks": [
@@ -183,6 +200,61 @@
    "nth": 0,
    "map": "objectives",
    "after": true
+  },
+  {
+   "method": "CoffeeBox.Resource::Gain",
+   "call": "System.Object::ToString",
+   "nth": 0,
+   "map": "resource_available",
+   "after": true
+  },
+  {
+   "method": "CoffeeBox.Resource::Gain",
+   "call": "System.Object::ToString",
+   "nth": 2,
+   "map": "resource_genitive",
+   "after": true
+  },
+  {
+   "method": "CoffeeBox.Resource::Lose",
+   "call": "System.Object::ToString",
+   "nth": 0,
+   "map": "resource_available",
+   "after": true
+  },
+  {
+   "method": "CoffeeBox.Resource::Lose",
+   "call": "System.Object::ToString",
+   "nth": 2,
+   "map": "resource_genitive",
+   "after": true
+  },
+  {
+   "method": "CoffeeBox.Resource::SetMaxValue",
+   "call": "System.Object::ToString",
+   "nth": 0,
+   "map": "resource_genitive",
+   "after": true
+  },
+  {
+   "method": "CoffeeBox.Resource::SetMaxValue",
+   "call": "System.Object::ToString",
+   "nth": 2,
+   "map": "resource_genitive",
+   "after": true
+  },
+  {
+   "method": "SaveTreeSlot::OnSelect",
+   "call": "Defective.JSON.JSONObject::op_Implicit",
+   "nth": 0,
+   "map": "timeofday",
+   "after": true
+  },
+  {
+   "method": "TimeOfDayManager::UpdateTimeOfDayTextLabel",
+   "call": "TMPro.TMP_Text::set_text",
+   "nth": 0,
+   "map": "timeofday"
   }
  ]
 }
