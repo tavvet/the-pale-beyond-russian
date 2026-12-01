@@ -183,12 +183,13 @@ def split_meta(text):
     return text[:pos], text[pos:]
 
 
-def check_translation(src, dst):
+def check_translation(src, dst, meta=True):
+    """meta=False: the code shows the whole string as is (no tail after @;$#^ to protect)"""
     errs = []
     if sorted(VAR_RE.findall(src)) != sorted(VAR_RE.findall(dst)):
         errs.append("variables differ")
-    s_disp, s_meta = split_meta(src)
-    d_disp, d_meta = split_meta(dst)
+    s_disp, s_meta = split_meta(src) if meta else (src, "")
+    d_disp, d_meta = split_meta(dst) if meta else (dst, "")
     if s_meta != d_meta:
         errs.append(f"meta tail changed: {s_meta!r} -> {d_meta!r}")
     if re.findall(r"£\S+", s_disp) != re.findall(r"£\S+", d_disp):
@@ -231,20 +232,24 @@ def fit(run, dst):
     return values
 
 
-def apply(story, mapping):
+def apply(story, mapping, plain_ids=frozenset()):
+    """plain_ids: run ids whose text the game shows without meta parsing (see check_translation)"""
     runs = collect(story)
     by_id = {k[1:]: v for k, v in mapping.items() if k.startswith("#")}
     by_tpl = {k: v for k, v in mapping.items() if not k.startswith("#")}
     stats = {"applied": 0, "errors": 0}
     errors = []
     for r in runs:
-        if r.kind == "logic":
+        # "logic" strings (compared, used as keys) are never translated by template; a few of them are
+        # display text built by Ink functions (week logs, item descriptions) and are translated only
+        # when listed explicitly by run id (work/tl/ink_logic.json via tl_build.py)
+        if r.kind == "logic" and r.id not in by_id:
             continue
         src = r.template()
         dst = by_id.get(r.id, by_tpl.get(src))
         if dst is None or dst == src:
             continue
-        errs = check_translation(src, dst)
+        errs = check_translation(src, dst, meta=r.id not in plain_ids)
         if not errs:
             try:
                 vals = fit(r, dst)

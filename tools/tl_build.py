@@ -35,7 +35,20 @@ if os.path.exists(ov_path):
     mapping.update(overrides)
 raw = open(orig_path, encoding="utf-8-sig").read()
 story = json.loads(raw)
-stats, errors = ink_lines.apply(story, mapping)
+# display text built inside Ink functions (week logs, item descriptions…): "logic" runs, which are not
+# translation units; translated per run id (tools/tl_logic.py build -> ink_logic.json)
+logic_path = os.path.join(tl_dir, "ink_logic.json")
+if os.path.exists(logic_path):
+    logic = json.load(open(logic_path, encoding="utf-8"))
+    kinds = {r.id: r.kind for r in ink_lines.collect(json.loads(raw))}
+    bad = [k for k in logic if kinds.get(k[1:]) != "logic"]
+    assert not bad, f"ink_logic.json: runs missing or not logic: {bad[:5]}"
+    mapping.update(logic)
+    import tl_logic  # noqa: E402
+    plain = frozenset(k[1:] for k in logic if tl_logic.plain_run(k[1:]))
+else:
+    plain = frozenset()
+stats, errors = ink_lines.apply(story, mapping, plain)
 
 
 def same_structure(a, b):

@@ -58,9 +58,12 @@ echo "== patching interface texts"
 "$PY" -I tools/patch_ui.py apply "$DATA" "$BK" work/patched translation/ui.json
 echo "== patching strings in Assembly-CSharp.dll"
 command -v dotnet >/dev/null || { echo "dotnet SDK not found (needed for tools/csstrings)" >&2; exit 1; }
-[[ -f work/csstrings-bin/csstrings.dll ]] || dotnet build tools/csstrings -c Release -o work/csstrings-bin >/dev/null
+dotnet build tools/csstrings -c Release -o work/csstrings-bin >/dev/null
 mkdir -p work/patched/Managed
 dotnet work/csstrings-bin/csstrings.dll patch "$BK/Managed/Assembly-CSharp.dll" translation/ui_code.json \
+  work/patched/Managed/Assembly-CSharp.dll "$DATA/Managed"
+# text the code builds at run time from game data (crew badges, time of day): translated where it is displayed
+dotnet work/csstrings-bin/csstrings.dll wrap work/patched/Managed/Assembly-CSharp.dll translation/ui_wrap.json \
   work/patched/Managed/Assembly-CSharp.dll "$DATA/Managed"
 
 # 6. install

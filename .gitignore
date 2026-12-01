@@ -30,3 +30,8 @@ __pycache__/
 # сборка утилиты для строк DLL
 work/csstrings-bin/
 work/ui/
+
+# локальное окружение Python
+work/venv/
+# английские тексты строк-логики (только локально; в репозиторий идёт work/tl/ink_logic.json)
+work/tl/logic/
