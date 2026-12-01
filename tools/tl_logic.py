@@ -3,9 +3,11 @@
 Such strings sit in str…/str blocks that are returned or passed to functions, so ink_lines treats them
 as logic (never translated by template). They are translated per run id instead.
 
-  tl_logic.py extract <ink.json> <ids.txt|-> <out en.json>    (internal helper, see NOTES.md)
-  tl_logic.py check   <ink.json> <en.json> <ru.json>
-  tl_logic.py build   <ink.json> <work/tl dir>                 -> <work/tl>/ink_logic.json
+  tl_logic.py check <ink.json> <en.json> <ru.json>
+  tl_logic.py build <ink.json> <work/tl dir>                  -> <work/tl>/ink_logic.json
+  tl_logic.py show  <ink.json> <work/tl dir>                  run id, English, Russian (tab-separated) for proofreading
+
+To fix a translation without the local en/ru lists, edit work/tl/ink_logic.json directly; tl_build.py re-checks it.
 
 en.json: [{"n": 1, "en": "...", "ids": ["<run id>", ...], ...}] — English, local only (work/tl/logic/, gitignored)
 ru.json: {"<n>": "<русский>"}
@@ -111,6 +113,12 @@ def main():
         path = os.path.join(tl, "ink_logic.json")
         json.dump(dict(sorted(out.items())), open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print(f"{len(out)} runs -> {path}")
+    elif cmd == "show":
+        runs = load_runs(sys.argv[2])
+        logic = json.load(open(os.path.join(sys.argv[3], "ink_logic.json"), encoding="utf-8"))
+        for k, ru in logic.items():
+            r = runs.get(k[1:])
+            print(f"{k[1:]}\t{r.template() if r else '?'}\t{ru}")
     else:
         sys.exit(__doc__)
 
